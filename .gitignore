@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/pdfs/
+data/paper_texts_cache.jsonl
+data/pilot_annotations.csv
+results/runs/
+results/benchmark_per_paper_details.json
