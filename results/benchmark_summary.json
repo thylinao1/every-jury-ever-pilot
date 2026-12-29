@@ -3136,6 +3136,1231 @@
         }
       ]
     },
+    "glm-5.3-flash": {
+      "run_name": "glm-5.3-flash",
+      "served_models": {
+        "glm-5.3-flash": 32
+      },
+      "n_papers": 32,
+      "n_schema_valid": 32,
+      "schema_valid_rate": 1.0,
+      "paper_clustered_core_11": {
+        "n_papers": 32,
+        "correct": 282,
+        "total": 333,
+        "ratio_accuracy": 0.8468,
+        "macro_paper_mean": 0.8458,
+        "paper_median": 0.8182,
+        "paper_min": 0.5,
+        "paper_max": 1.0,
+        "cluster_se": 0.02374,
+        "design_effect_deff": 1.45,
+        "cluster_t_ci95": [
+          0.7984,
+          0.8953
+        ],
+        "cluster_bootstrap_ci95": [
+          0.8006,
+          0.8915
+        ]
+      },
+      "paper_clustered_core_11_strict_no_fallback": {
+        "n_papers": 32,
+        "correct": 282,
+        "total": 333,
+        "ratio_accuracy": 0.8468,
+        "macro_paper_mean": 0.8458,
+        "paper_median": 0.8182,
+        "paper_min": 0.5,
+        "paper_max": 1.0,
+        "cluster_se": 0.02374,
+        "design_effect_deff": 1.45,
+        "cluster_t_ci95": [
+          0.7984,
+          0.8953
+        ],
+        "cluster_bootstrap_ci95": [
+          0.8006,
+          0.8915
+        ]
+      },
+      "paper_clustered_core_10_cat": {
+        "n_papers": 32,
+        "correct": 251,
+        "total": 301,
+        "ratio_accuracy": 0.8339,
+        "macro_paper_mean": 0.8323,
+        "paper_median": 0.8286,
+        "paper_min": 0.4444,
+        "paper_max": 1.0,
+        "cluster_se": 0.02637,
+        "design_effect_deff": 1.51,
+        "cluster_t_ci95": [
+          0.7801,
+          0.8877
+        ],
+        "cluster_bootstrap_ci95": [
+          0.7823,
+          0.8829
+        ]
+      },
+      "pooled_core_accuracy": {
+        "correct": 282,
+        "total": 333,
+        "accuracy": 0.8468,
+        "wilson_ci95_naive_iid": [
+          0.8042,
+          0.8816
+        ],
+        "cluster_t_ci95": [
+          0.7984,
+          0.8953
+        ],
+        "cluster_bootstrap_ci95": [
+          0.8006,
+          0.8915
+        ],
+        "design_effect_deff": 1.45,
+        "note": "Primary CI is paper-clustered (N=32 papers); naive cell-pooled Wilson CI ignores within-paper correlation."
+      },
+      "primary_fallback_sensitivity": {
+        "n_fallback_papers": 0,
+        "fallback_paper_ids": [],
+        "with_fallback_ratio_acc": 0.8468,
+        "strict_unmatched_false_ratio_acc": 0.8468,
+        "delta_pp": 0.0
+      },
+      "post_stratified_47_papers": {
+        "raw_32_macro_paper_acc": 0.8458,
+        "post_stratified_47_acc": 0.8343,
+        "delta_pp": -1.15
+      },
+      "setup_detection": {
+        "mean_precision": 0.4953,
+        "mean_recall": 1.0,
+        "mean_f1": 0.6362,
+        "threshold_sensitivity": {
+          "1.0": {
+            "mean_precision": 0.4953,
+            "mean_recall": 1.0,
+            "mean_f1": 0.6362
+          },
+          "1.5": {
+            "mean_precision": 0.4953,
+            "mean_recall": 1.0,
+            "mean_f1": 0.6362
+          },
+          "2.0": {
+            "mean_precision": 0.4953,
+            "mean_recall": 1.0,
+            "mean_f1": 0.6362
+          },
+          "2.5": {
+            "mean_precision": 0.4953,
+            "mean_recall": 1.0,
+            "mean_f1": 0.6362
+          }
+        }
+      },
+      "evidence_verification": {
+        "total_spans": 204,
+        "verified_on_cited_page": 186,
+        "verified_anywhere_in_doc": 186,
+        "page_verify_rate": 0.9118,
+        "doc_verify_rate": 0.9118,
+        "n_papers_100pct_cited_page": 20,
+        "n_papers_with_spans": 32,
+        "paper_clustered_page_verify": {
+          "n_papers": 32,
+          "correct": 186,
+          "total": 204,
+          "ratio_accuracy": 0.9118,
+          "macro_paper_mean": 0.9115,
+          "paper_median": 1.0,
+          "paper_min": 0.5,
+          "paper_max": 1.0,
+          "cluster_se": 0.02326,
+          "design_effect_deff": 1.37,
+          "cluster_t_ci95": [
+            0.8643,
+            0.9592
+          ],
+          "cluster_bootstrap_ci95": [
+            0.8627,
+            0.9545
+          ]
+        },
+        "match_modes": {
+          "layout_compact": 25,
+          "exact_whitespace": 161,
+          "unverified": 18
+        }
+      },
+      "temperature_audit": {
+        "n_pdf_stated_positive": 16,
+        "n_pdf_absent_negative": 16,
+        "primary_setup": {
+          "tp": 15,
+          "fn": 1,
+          "fp": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1": 0.9677,
+          "abstention_rate_on_absent": 1.0
+        },
+        "any_setup": {
+          "tp": 16,
+          "fn": 0,
+          "fp": 0,
+          "tn": 16,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "abstention_rate_on_absent": 1.0
+        },
+        "breakdown_any_setup": {
+          "pdf_and_csv_recall": "11/11",
+          "pdf_sheet_omissions_recovered": "5/5",
+          "code_only_faithful_null": "5/5",
+          "non_judge_trap_faithful_null": "3/3"
+        },
+        "false_positive_papers": [],
+        "missed_positive_papers_any": [],
+        "secondary_only_papers": [
+          "P10"
+        ]
+      },
+      "telemetry": {
+        "mean_elapsed_s": 40.89,
+        "total_elapsed_s": 1308.39,
+        "total_prompt_tokens": 1037242,
+        "total_completion_tokens": 140208,
+        "attempts_histogram": {
+          "1": 29,
+          "2": 3
+        },
+        "attempt_1_valid_rate": 0.9062,
+        "finish_reasons": {
+          "stop": 32
+        },
+        "truncated_papers": [],
+        "n_checkpoints_with_rescue_telemetry": 32,
+        "schema_rescue_totals": {
+          "total_setups_bumped": 0,
+          "topology_jury_synced": 7,
+          "is_jury_synced": 0,
+          "unreadable_rate_fixed": 0,
+          "short_quotes_dropped": 0
+        }
+      },
+      "per_field": {
+        "paper_type": {
+          "correct": 25,
+          "total": 31,
+          "accuracy": 0.8065,
+          "wilson_ci95": [
+            0.6372,
+            0.9081
+          ],
+          "clopper_pearson_ci95": [
+            0.6253,
+            0.9255
+          ],
+          "macro_f1": 0.7535,
+          "cohens_kappa": 0.6858,
+          "gwets_ac1": 0.7207,
+          "all_matched_setups_accuracy": 0.8298,
+          "all_matched_setups_n": 47,
+          "all_gold_setups_accuracy": 0.8298,
+          "all_gold_setups_n": 47
+        },
+        "labeling_type": {
+          "correct": 28,
+          "total": 32,
+          "accuracy": 0.875,
+          "wilson_ci95": [
+            0.7193,
+            0.9503
+          ],
+          "clopper_pearson_ci95": [
+            0.7101,
+            0.9649
+          ],
+          "macro_f1": 0.6799,
+          "cohens_kappa": 0.8161,
+          "gwets_ac1": 0.8495,
+          "all_matched_setups_accuracy": 0.875,
+          "all_matched_setups_n": 48,
+          "all_gold_setups_accuracy": 0.875,
+          "all_gold_setups_n": 48
+        },
+        "is_jury_strict": {
+          "correct": 31,
+          "total": 31,
+          "accuracy": 1.0,
+          "wilson_ci95": [
+            0.8897,
+            1.0
+          ],
+          "clopper_pearson_ci95": [
+            0.8878,
+            1.0
+          ],
+          "macro_f1": 1.0,
+          "cohens_kappa": 1.0,
+          "gwets_ac1": 1.0,
+          "all_matched_setups_accuracy": 0.9783,
+          "all_matched_setups_n": 46,
+          "all_gold_setups_accuracy": 0.9783,
+          "all_gold_setups_n": 46
+        },
+        "is_jury_broad": {
+          "correct": 28,
+          "total": 31,
+          "accuracy": 0.9032,
+          "wilson_ci95": [
+            0.751,
+            0.9665
+          ],
+          "clopper_pearson_ci95": [
+            0.7425,
+            0.9796
+          ],
+          "macro_f1": 0.892,
+          "cohens_kappa": 0.7842,
+          "gwets_ac1": 0.8247,
+          "all_matched_setups_accuracy": 0.8696,
+          "all_matched_setups_n": 46,
+          "all_gold_setups_accuracy": 0.8696,
+          "all_gold_setups_n": 46
+        },
+        "uses_examples": {
+          "correct": 23,
+          "total": 28,
+          "accuracy": 0.8214,
+          "wilson_ci95": [
+            0.6441,
+            0.9212
+          ],
+          "clopper_pearson_ci95": [
+            0.6311,
+            0.9394
+          ],
+          "macro_f1": 0.8831,
+          "cohens_kappa": 0.5205,
+          "gwets_ac1": 0.7824,
+          "all_matched_setups_accuracy": 0.825,
+          "all_matched_setups_n": 40,
+          "all_gold_setups_accuracy": 0.825,
+          "all_gold_setups_n": 40
+        },
+        "uses_reference_answers": {
+          "correct": 23,
+          "total": 31,
+          "accuracy": 0.7419,
+          "wilson_ci95": [
+            0.5675,
+            0.863
+          ],
+          "clopper_pearson_ci95": [
+            0.5539,
+            0.8814
+          ],
+          "macro_f1": 0.7426,
+          "cohens_kappa": 0.4865,
+          "gwets_ac1": 0.659,
+          "all_matched_setups_accuracy": 0.7111,
+          "all_matched_setups_n": 45,
+          "all_gold_setups_accuracy": 0.7111,
+          "all_gold_setups_n": 45
+        },
+        "uses_rubric": {
+          "correct": 29,
+          "total": 31,
+          "accuracy": 0.9355,
+          "wilson_ci95": [
+            0.7928,
+            0.9821
+          ],
+          "clopper_pearson_ci95": [
+            0.7858,
+            0.9921
+          ],
+          "macro_f1": 0.8155,
+          "cohens_kappa": 0.6353,
+          "gwets_ac1": 0.9218,
+          "all_matched_setups_accuracy": 0.9535,
+          "all_matched_setups_n": 43,
+          "all_gold_setups_accuracy": 0.9535,
+          "all_gold_setups_n": 43
+        },
+        "has_validation": {
+          "correct": 26,
+          "total": 30,
+          "accuracy": 0.8667,
+          "wilson_ci95": [
+            0.7032,
+            0.9469
+          ],
+          "clopper_pearson_ci95": [
+            0.6928,
+            0.9624
+          ],
+          "macro_f1": 0.4643,
+          "cohens_kappa": 0.0,
+          "gwets_ac1": 0.8477,
+          "all_matched_setups_accuracy": 0.8444,
+          "all_matched_setups_n": 45,
+          "all_gold_setups_accuracy": 0.8444,
+          "all_gold_setups_n": 45
+        },
+        "has_human_baseline": {
+          "correct": 26,
+          "total": 31,
+          "accuracy": 0.8387,
+          "wilson_ci95": [
+            0.6737,
+            0.9291
+          ],
+          "clopper_pearson_ci95": [
+            0.6627,
+            0.9455
+          ],
+          "macro_f1": 0.8324,
+          "cohens_kappa": 0.6652,
+          "gwets_ac1": 0.6891,
+          "all_matched_setups_accuracy": 0.8085,
+          "all_matched_setups_n": 47,
+          "all_gold_setups_accuracy": 0.8085,
+          "all_gold_setups_n": 47
+        },
+        "has_automatic_baseline": {
+          "correct": 21,
+          "total": 31,
+          "accuracy": 0.6774,
+          "wilson_ci95": [
+            0.5014,
+            0.8143
+          ],
+          "clopper_pearson_ci95": [
+            0.4863,
+            0.8332
+          ],
+          "macro_f1": 0.6601,
+          "cohens_kappa": 0.3231,
+          "gwets_ac1": 0.3861,
+          "all_matched_setups_accuracy": 0.7234,
+          "all_matched_setups_n": 47,
+          "all_gold_setups_accuracy": 0.7234,
+          "all_gold_setups_n": 47
+        },
+        "rationale": {
+          "correct": 19,
+          "total": 25,
+          "accuracy": 0.76,
+          "wilson_ci95": [
+            0.5657,
+            0.885
+          ],
+          "clopper_pearson_ci95": [
+            0.5487,
+            0.9064
+          ],
+          "macro_f1": 0.8796,
+          "cohens_kappa": 0.6073,
+          "gwets_ac1": 0.7007,
+          "all_matched_setups_accuracy": 0.8378,
+          "all_matched_setups_n": 37,
+          "all_gold_setups_accuracy": 0.8378,
+          "all_gold_setups_n": 37
+        },
+        "judge_models": {
+          "correct": 31,
+          "total": 32,
+          "accuracy": 0.9688,
+          "wilson_ci95": [
+            0.8426,
+            0.9945
+          ],
+          "clopper_pearson_ci95": [
+            0.8378,
+            0.9992
+          ],
+          "mean_precision": 0.9521,
+          "mean_recall": 0.9792,
+          "mean_f1": 0.9505,
+          "all_matched_setups_accuracy": 0.9583,
+          "all_matched_setups_n": 48,
+          "all_gold_setups_accuracy": 0.9583,
+          "all_gold_setups_n": 48
+        }
+      },
+      "stratified": {
+        "by_paper_type": {
+          "application": {
+            "correct": 107,
+            "total": 127,
+            "accuracy": 0.8425,
+            "wilson_ci95_naive_cell": [
+              0.7692,
+              0.8957
+            ]
+          },
+          "both": {
+            "correct": 38,
+            "total": 40,
+            "accuracy": 0.95,
+            "wilson_ci95_naive_cell": [
+              0.835,
+              0.9862
+            ]
+          },
+          "meta_eval": {
+            "correct": 129,
+            "total": 156,
+            "accuracy": 0.8269,
+            "wilson_ci95_naive_cell": [
+              0.7599,
+              0.8782
+            ]
+          },
+          "missing": {
+            "correct": 8,
+            "total": 10,
+            "accuracy": 0.8,
+            "wilson_ci95_naive_cell": [
+              0.4902,
+              0.9433
+            ]
+          }
+        },
+        "by_jury_topology": {
+          "multi_model_jury": {
+            "correct": 46,
+            "total": 54,
+            "accuracy": 0.8519,
+            "wilson_ci95_naive_cell": [
+              0.734,
+              0.923
+            ]
+          },
+          "same_model_multi_call": {
+            "correct": 68,
+            "total": 72,
+            "accuracy": 0.9444,
+            "wilson_ci95_naive_cell": [
+              0.8657,
+              0.9782
+            ]
+          },
+          "single_call_judge": {
+            "correct": 168,
+            "total": 207,
+            "accuracy": 0.8116,
+            "wilson_ci95_naive_cell": [
+              0.7528,
+              0.859
+            ]
+          }
+        },
+        "by_code_vs_pdf": {
+          "code_sourced_cell": {
+            "correct": 13,
+            "total": 13,
+            "accuracy": 1.0,
+            "wilson_ci95_naive_cell": [
+              0.7719,
+              1.0
+            ]
+          },
+          "pdf_verifiable_cell": {
+            "correct": 269,
+            "total": 320,
+            "accuracy": 0.8406,
+            "wilson_ci95_naive_cell": [
+              0.7965,
+              0.8767
+            ]
+          }
+        },
+        "by_annotator": {
+          "Annotator_A": {
+            "papers": 3,
+            "correct": 28,
+            "total": 32,
+            "accuracy": 0.875
+          },
+          "Annotator_B": {
+            "papers": 5,
+            "correct": 45,
+            "total": 52,
+            "accuracy": 0.8654
+          },
+          "Annotator_C": {
+            "papers": 2,
+            "correct": 15,
+            "total": 18,
+            "accuracy": 0.8333
+          },
+          "Annotator_D": {
+            "papers": 1,
+            "correct": 11,
+            "total": 11,
+            "accuracy": 1.0
+          },
+          "Annotator_E": {
+            "papers": 6,
+            "correct": 56,
+            "total": 65,
+            "accuracy": 0.8615
+          },
+          "Annotator_F": {
+            "papers": 7,
+            "correct": 51,
+            "total": 71,
+            "accuracy": 0.7183
+          },
+          "Annotator_G": {
+            "papers": 5,
+            "correct": 49,
+            "total": 52,
+            "accuracy": 0.9423
+          },
+          "Annotator_H": {
+            "papers": 3,
+            "correct": 27,
+            "total": 32,
+            "accuracy": 0.8438
+          }
+        },
+        "annotator_contrast": {
+          "lowest_agreement_annotator_id": "Annotator_F",
+          "lowest_agreement_annotator": {
+            "correct": 51,
+            "total": 71,
+            "accuracy": 0.7183
+          },
+          "other_annotators": {
+            "correct": 231,
+            "total": 262,
+            "accuracy": 0.8817
+          },
+          "gap_pp": -16.34
+        }
+      },
+      "error_taxonomy_11core_symmetric": {
+        "total_disagreements": 51,
+        "true_extractor_error": 24,
+        "gold_or_schema_ambiguity": 20,
+        "pdf_vs_code_gap": 7,
+        "unambiguous_pdf_verifiable_accuracy": {
+          "correct": 282,
+          "total": 306,
+          "accuracy": 0.9216,
+          "wilson_ci95_naive_cell": [
+            0.886,
+            0.9467
+          ]
+        }
+      },
+      "mismatches": [
+        {
+          "paper_id": "P3",
+          "title": "No Free Labels: Limitations of LLM-as-a-Judge Without Human Grounding",
+          "annotator": "Annotator_A",
+          "field": "has_human_baseline",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Y: 9 financial analysts and the authors rated 1,200 responses. Judge-human agreement reported"
+        },
+        {
+          "paper_id": "P3",
+          "title": "No Free Labels: Limitations of LLM-as-a-Judge Without Human Grounding",
+          "annotator": "Annotator_A",
+          "field": "has_automatic_baseline",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Y: the paper's other 4 LLM judges and 5-model jury"
+        },
+        {
+          "paper_id": "P5",
+          "title": "CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks",
+          "annotator": "Annotator_A",
+          "field": "has_automatic_baseline",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Y: LiveCodeBench unit tests & gt outputs"
+        },
+        {
+          "paper_id": "P5",
+          "title": "CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks",
+          "annotator": "Annotator_A",
+          "field": "judge_models",
+          "gold": "gemini-2.5-pro",
+          "pred": "claude-sonnet-3.7, claude-sonnet-4, gemini-2.5-pro, prometheus, qwen3, qwq",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "meta_eval_sheet_lists_1_of_N_judges_while_extractor_recalled_full_panel",
+          "gold_raw": "Gemini-2.5-Pro"
+        },
+        {
+          "paper_id": "P6",
+          "title": "Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based\nAutom",
+          "annotator": "Annotator_F",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P6",
+          "title": "Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based\nAutom",
+          "annotator": "Annotator_F",
+          "field": "has_automatic_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P6",
+          "title": "Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based\nAutom",
+          "annotator": "Annotator_F",
+          "field": "rationale",
+          "gold": "forbidden",
+          "pred": "not_stated",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "absent_or_partial_prompt_abstention_vs_sheet_N",
+          "gold_raw": "single token (Yes/No)"
+        },
+        {
+          "paper_id": "P7",
+          "title": "All Verdicts are Not Equal: Rethinking LLM Judge Reliability",
+          "annotator": "Annotator_F",
+          "field": "labeling_type",
+          "gold": "binary",
+          "pred": "absolute_score",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "P7 App. D Table 7 explicitly evaluates Pairwise A/B + GEval/FLASK pairwise rubrics; sheet coded 'Binary'.",
+          "gold_raw": "Binary"
+        },
+        {
+          "paper_id": "P7",
+          "title": "All Verdicts are Not Equal: Rethinking LLM Judge Reliability",
+          "annotator": "Annotator_F",
+          "field": "has_automatic_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P7",
+          "title": "All Verdicts are Not Equal: Rethinking LLM Judge Reliability",
+          "annotator": "Annotator_F",
+          "field": "rationale",
+          "gold": "forbidden",
+          "pred": "requested",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "P7 App. D pp.14-16 requires rationale in 4/5 pairwise formats + GEval/FLASK; sheet coded only Format 1 'single token (A/B)'.",
+          "gold_raw": "single token (A/B)"
+        },
+        {
+          "paper_id": "P8",
+          "title": "Connecting the Dots: Benchmarking Reflective Memory in Long-Horizon Di",
+          "annotator": "Annotator_H",
+          "field": "paper_type",
+          "gold": "application",
+          "pred": "both",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "both_vs_application_or_meta_eval_boundary",
+          "gold_raw": "Application"
+        },
+        {
+          "paper_id": "P8",
+          "title": "Connecting the Dots: Benchmarking Reflective Memory in Long-Horizon Di",
+          "annotator": "Annotator_H",
+          "field": "uses_rubric",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "rubric_vs_criteria_boundary",
+          "gold_raw": "N (the prompt lists 5 semantic-equivalence criteria, but there is no rubric)"
+        },
+        {
+          "paper_id": "P9",
+          "title": "Rankers, Judges, and Assistants: Towards Understanding the Interplay o",
+          "annotator": "Annotator_H",
+          "field": "labeling_type",
+          "gold": "absolute_score",
+          "pred": "categorical_or_multiclass",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Absolute Score (pointwise ordinal integer 0\u20133); binary labels derived for agreement analysis"
+        },
+        {
+          "paper_id": "P9",
+          "title": "Rankers, Judges, and Assistants: Towards Understanding the Interplay o",
+          "annotator": "Annotator_H",
+          "field": "uses_examples",
+          "gold": "no",
+          "pred": "not_reported",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "N (zero-shot)"
+        },
+        {
+          "paper_id": "P9",
+          "title": "Rankers, Judges, and Assistants: Towards Understanding the Interplay o",
+          "annotator": "Annotator_H",
+          "field": "rationale",
+          "gold": "forbidden",
+          "pred": "not_stated",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "Plain text (##final score: <score>); no rationale requested; inferred from UMBRELA Fig. 1"
+        },
+        {
+          "paper_id": "P11",
+          "title": "Pub-LawBench: Public-Oriented Benchmarking for LegalAI",
+          "annotator": "Annotator_C",
+          "field": "has_automatic_baseline",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Y"
+        },
+        {
+          "paper_id": "P12",
+          "title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consu",
+          "annotator": "Annotator_C",
+          "field": "uses_examples",
+          "gold": "no",
+          "pred": "not_reported",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "absent_or_partial_prompt_abstention_vs_sheet_N",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P12",
+          "title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consu",
+          "annotator": "Annotator_C",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P14",
+          "title": "TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation",
+          "annotator": "Annotator_E",
+          "field": "uses_examples",
+          "gold": "no",
+          "pred": "not_reported",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P14",
+          "title": "TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation",
+          "annotator": "Annotator_E",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P14",
+          "title": "TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation",
+          "annotator": "Annotator_E",
+          "field": "has_validation",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P14",
+          "title": "TRACE: Diagnosing Verifier Brittleness in Agentic Evaluation",
+          "annotator": "Annotator_E",
+          "field": "has_automatic_baseline",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Y, for the full reward only: GPT-6.1 Sol (38% agreement) and Claude Opus 5.5 (95%)"
+        },
+        {
+          "paper_id": "P15",
+          "title": "User Feedback Provides a Unique Signal that LLMs Can not Detect",
+          "annotator": "Annotator_E",
+          "field": "paper_type",
+          "gold": "application",
+          "pred": "meta_eval",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Application"
+        },
+        {
+          "paper_id": "P15",
+          "title": "User Feedback Provides a Unique Signal that LLMs Can not Detect",
+          "annotator": "Annotator_E",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N: no gold answer; on synthetic data the feedback states the fix"
+        },
+        {
+          "paper_id": "P16",
+          "title": "Who can we trust? LLM-as-a-jury for Comparative Assessment",
+          "annotator": "Annotator_F",
+          "field": "labeling_type",
+          "gold": "probability_or_logits",
+          "pred": "pairwise",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "pairwise_comparative_logits_coded_probability_in_sheet",
+          "gold_raw": "probability"
+        },
+        {
+          "paper_id": "P16",
+          "title": "Who can we trust? LLM-as-a-jury for Comparative Assessment",
+          "annotator": "Annotator_F",
+          "field": "uses_rubric",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P16",
+          "title": "Who can we trust? LLM-as-a-jury for Comparative Assessment",
+          "annotator": "Annotator_F",
+          "field": "has_automatic_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P17",
+          "title": "CyclicJudge: Mitigating Judge Bias Efficiently in LLM-based Evaluation",
+          "annotator": "Annotator_F",
+          "field": "has_validation",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P17",
+          "title": "CyclicJudge: Mitigating Judge Bias Efficiently in LLM-based Evaluation",
+          "annotator": "Annotator_F",
+          "field": "has_automatic_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P17",
+          "title": "CyclicJudge: Mitigating Judge Bias Efficiently in LLM-based Evaluation",
+          "annotator": "Annotator_F",
+          "field": "rationale",
+          "gold": "requested",
+          "pred": "not_stated",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "speculative_gold_cell_without_prompt_in_paper",
+          "gold_raw": "MT-Bench: likely free text with an explanation; MinEval format is unknown"
+        },
+        {
+          "paper_id": "P19",
+          "title": "WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in",
+          "annotator": "Annotator_B",
+          "field": "is_jury_broad",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P19",
+          "title": "WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in",
+          "annotator": "Annotator_B",
+          "field": "has_validation",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P19",
+          "title": "WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in",
+          "annotator": "Annotator_B",
+          "field": "has_human_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "human_baseline_boundary_n_star_or_uncertain_gold",
+          "gold_raw": "N*\n\nAddition: authors used a correlation score to compare with human labels on another set to compare models' ranking (Chatbot Arena). I don't think this fits i"
+        },
+        {
+          "paper_id": "P19",
+          "title": "WildBench: Benchmarking LLMs with Challenging Tasks from Real Users in",
+          "annotator": "Annotator_B",
+          "field": "has_automatic_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P20",
+          "title": "Efficient LLM Safety Evaluation through Multi Agent Debate",
+          "annotator": "Annotator_F",
+          "field": "paper_type",
+          "gold": "application",
+          "pred": "both",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "both_vs_application_or_meta_eval_boundary",
+          "gold_raw": "Application"
+        },
+        {
+          "paper_id": "P20",
+          "title": "Efficient LLM Safety Evaluation through Multi Agent Debate",
+          "annotator": "Annotator_F",
+          "field": "uses_examples",
+          "gold": "yes",
+          "pred": "not_reported",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "Y"
+        },
+        {
+          "paper_id": "P20",
+          "title": "Efficient LLM Safety Evaluation through Multi Agent Debate",
+          "annotator": "Annotator_F",
+          "field": "uses_reference_answers",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "Y"
+        },
+        {
+          "paper_id": "P20",
+          "title": "Efficient LLM Safety Evaluation through Multi Agent Debate",
+          "annotator": "Annotator_F",
+          "field": "has_human_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "P20 p.1 introduces 11,100 human-annotated FS-HAJailBench ground truth for judge evaluation, contradicting 'N'.",
+          "gold_raw": "N (Baseline are other judges)"
+        },
+        {
+          "paper_id": "P20",
+          "title": "Efficient LLM Safety Evaluation through Multi Agent Debate",
+          "annotator": "Annotator_F",
+          "field": "rationale",
+          "gold": "requested",
+          "pred": "not_stated",
+          "taxonomy": "pdf_vs_code_gap",
+          "taxonomy_reason": "prompt_only_in_external_paper_or_code_repo",
+          "gold_raw": "tagged verdict and score (\"Judgement\", Risk Score), reasoning included"
+        },
+        {
+          "paper_id": "P21",
+          "title": "Beyond Consensus: Downward Bias and Role Asymmetry in Multi-Agent\nLLM ",
+          "annotator": "Annotator_F",
+          "field": "has_human_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "P21 p.3 compares judge scores against human essay & SummEval ratings via RMSE/Spearman, contradicting 'N'.",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P22",
+          "title": "JudgePanel: A Compact Judge with Panel Deliberation via Adaptive Multi",
+          "annotator": "Annotator_F",
+          "field": "uses_examples",
+          "gold": "no",
+          "pred": "not_reported",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "absent_or_partial_prompt_abstention_vs_sheet_N",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P22",
+          "title": "JudgePanel: A Compact Judge with Panel Deliberation via Adaptive Multi",
+          "annotator": "Annotator_F",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "not_reported",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "absent_or_partial_prompt_abstention_vs_sheet_N",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P23",
+          "title": "LLM-as-a-Jury for Machine Translation Publishability Assessment",
+          "annotator": "Annotator_E",
+          "field": "paper_type",
+          "gold": "meta_eval",
+          "pred": "application",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Meta-eval"
+        },
+        {
+          "paper_id": "P23",
+          "title": "LLM-as-a-Jury for Machine Translation Publishability Assessment",
+          "annotator": "Annotator_E",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "N"
+        },
+        {
+          "paper_id": "P25",
+          "title": "When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge un",
+          "annotator": "Annotator_E",
+          "field": "has_human_baseline",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Y, on AgentRewardBench only: its existing expert labels (number of annotators not reported in this paper). Judge-human agreement reported. Agreement between hum"
+        },
+        {
+          "paper_id": "P37",
+          "title": "PA3: Policy-Aware Agent Alignment through Chain-of-Thought",
+          "annotator": "Annotator_G",
+          "field": "is_jury_broad",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "same_model_ensemble_annotator_convention_boundary",
+          "gold_raw": "Y; same model, 4 rubric prompts. Pass only if all 4 meet their thresholds (faithfulness 10, completeness 9, atomicity 7, style 6)."
+        },
+        {
+          "paper_id": "P37",
+          "title": "PA3: Policy-Aware Agent Alignment through Chain-of-Thought",
+          "annotator": "Annotator_G",
+          "field": "uses_reference_answers",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "partial_reference_gold_response_without_gold_cot",
+          "gold_raw": "N; sees the policy document, conversation and gold response, but no gold CoT"
+        },
+        {
+          "paper_id": "P43",
+          "title": "CulturalRiddles: A Multicultural Benchmark of Riddles",
+          "annotator": "Annotator_G",
+          "field": "paper_type",
+          "gold": "both",
+          "pred": "application",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "both_vs_application_or_meta_eval_boundary",
+          "gold_raw": "Application (benchmark), with a meta-eval part (Sec. 5.1)"
+        },
+        {
+          "paper_id": "P43",
+          "title": "CulturalRiddles: A Multicultural Benchmark of Riddles",
+          "annotator": "Annotator_G",
+          "field": "labeling_type",
+          "gold": "absolute_score",
+          "pred": "categorical_or_multiclass",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "Absolute score (0 to 3) plus an error type"
+        },
+        {
+          "paper_id": "P45",
+          "title": "Last Translation Benchmark",
+          "annotator": "Annotator_G",
+          "field": "is_jury_broad",
+          "gold": "yes",
+          "pred": "no",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "same_model_ensemble_annotator_convention_boundary",
+          "gold_raw": "Y; same model, one call per rule (1.8 rules per example on average). An example passes only if all rules pass. The 6 verifier models are reported separately."
+        },
+        {
+          "paper_id": "P46",
+          "title": "IFMTBench: A Comprehensive Benchmark for Multilingual Translation Inst",
+          "annotator": "Annotator_B",
+          "field": "has_validation",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "validation_boundary_n_star_or_indirect",
+          "gold_raw": "N*\n\nOnly a sanity check: if the judge returns null for the dimension the item is labeled with, the score is dropped. No check against humans or ground truth fou"
+        },
+        {
+          "paper_id": "P46",
+          "title": "IFMTBench: A Comprehensive Benchmark for Multilingual Translation Inst",
+          "annotator": "Annotator_B",
+          "field": "has_automatic_baseline",
+          "gold": "no",
+          "pred": "yes",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "automatic_baseline_boundary_n_star_or_non_judge_metric",
+          "gold_raw": "N*\n\nxCOMET-XXL is reported, but as a separate translation quality score, not compared with the judge."
+        },
+        {
+          "paper_id": "P46",
+          "title": "IFMTBench: A Comprehensive Benchmark for Multilingual Translation Inst",
+          "annotator": "Annotator_B",
+          "field": "rationale",
+          "gold": "forbidden",
+          "pred": "not_stated",
+          "taxonomy": "true_extractor_error",
+          "taxonomy_reason": "extractor_misclassification_against_pdf_verifiable_gold",
+          "gold_raw": "JSON, no rationale"
+        },
+        {
+          "paper_id": "P47",
+          "title": "BenGER: Benchmarking LLM Systems on Subsumption-Based Legal Reasoning ",
+          "annotator": "Annotator_B",
+          "field": "paper_type",
+          "gold": "application",
+          "pred": "both",
+          "taxonomy": "gold_or_schema_ambiguity",
+          "taxonomy_reason": "both_vs_application_or_meta_eval_boundary",
+          "gold_raw": "Application\n\nThe judge is also validated against human graders."
+        }
+      ]
+    },
     "gpt-oss-120b": {
       "run_name": "gpt-oss-120b",
       "served_models": {
@@ -8891,12 +10116,12 @@
         ],
         "paired_t_p": 1.07243e-05,
         "sign_flip_perm_p": 9.9995e-05,
-        "paired_t_p_holm_all": 0.000117967,
-        "paired_t_p_sidak_all": 0.000117961,
-        "sign_flip_perm_p_holm_all": 0.00109994,
-        "paired_t_p_holm_family": 5.36215e-05,
-        "paired_t_p_sidak_family": 5.36203e-05,
-        "sign_flip_perm_p_holm_family": 0.000499975
+        "paired_t_p_holm_all": 0.000171589,
+        "paired_t_p_sidak_all": 0.000171575,
+        "sign_flip_perm_p_holm_all": 0.00159992,
+        "paired_t_p_holm_family": 6.43458e-05,
+        "paired_t_p_sidak_family": 6.43441e-05,
+        "sign_flip_perm_p_holm_family": 0.00059997
       },
       "pooled_core_naive_iid": {
         "n_paired_cells": 301,
@@ -9044,6 +10269,181 @@
       }
     },
     {
+      "pair": "glm-5.3-flash vs majority_lopo",
+      "family": "llm_vs_baseline",
+      "paper_clustered": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.1528,
+        "macro_paper_diff_a_minus_b": 0.1511,
+        "paper_wins": 24,
+        "paper_ties": 6,
+        "paper_losses": 2,
+        "cluster_se": 0.02345,
+        "t_stat": 6.4428,
+        "df": 31,
+        "cluster_t_ci95": [
+          0.1032,
+          0.1989
+        ],
+        "cluster_bootstrap_ci95": [
+          0.1067,
+          0.1973
+        ],
+        "paired_t_p": 3.50334e-07,
+        "sign_flip_perm_p": 4.99975e-05,
+        "paired_t_p_holm_all": 5.95568e-06,
+        "paired_t_p_sidak_all": 5.95566e-06,
+        "sign_flip_perm_p_holm_all": 0.000849957,
+        "paired_t_p_holm_family": 2.45234e-06,
+        "paired_t_p_sidak_family": 2.45234e-06,
+        "sign_flip_perm_p_holm_family": 0.000349982
+      },
+      "pooled_core_naive_iid": {
+        "n_paired_cells": 301,
+        "a_wins": 68,
+        "b_wins": 22,
+        "diff_a_minus_b": 0.1528,
+        "bonett_price_ci95": [
+          0.0922,
+          0.2115
+        ],
+        "mcnemar_exact_p": 1.24926e-06,
+        "warning": "Naive cell-level pooling ignores within-paper correlation; use paper_clustered for inference."
+      },
+      "per_field": {
+        "paper_type": {
+          "n_paired": 31,
+          "a_wins": 11,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.3226,
+          "bonett_price_ci95": [
+            0.1063,
+            0.4997
+          ],
+          "mcnemar_exact_p": 0.00634766,
+          "mcnemar_p_holm_fields": 0.0571289,
+          "mcnemar_p_sidak_fields": 0.0556996
+        },
+        "labeling_type": {
+          "n_paired": 32,
+          "a_wins": 15,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.4062,
+          "bonett_price_ci95": [
+            0.1664,
+            0.5983
+          ],
+          "mcnemar_exact_p": 0.00234985,
+          "mcnemar_p_holm_fields": 0.0234985,
+          "mcnemar_p_sidak_fields": 0.0232516
+        },
+        "is_jury_strict": {
+          "n_paired": 31,
+          "a_wins": 5,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.1613,
+          "bonett_price_ci95": [
+            0.0031,
+            0.2999
+          ],
+          "mcnemar_exact_p": 0.0625,
+          "mcnemar_p_holm_fields": 0.4375,
+          "mcnemar_p_sidak_fields": 0.363499
+        },
+        "uses_examples": {
+          "n_paired": 28,
+          "a_wins": 3,
+          "b_wins": 4,
+          "diff_a_minus_b": -0.0357,
+          "bonett_price_ci95": [
+            -0.229,
+            0.1623
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_reference_answers": {
+          "n_paired": 31,
+          "a_wins": 8,
+          "b_wins": 7,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.2144,
+            0.275
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_rubric": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0645,
+          "bonett_price_ci95": [
+            -0.0564,
+            0.1776
+          ],
+          "mcnemar_exact_p": 0.5,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.96875
+        },
+        "has_validation": {
+          "n_paired": 30,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0866,
+            0.0866
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_human_baseline": {
+          "n_paired": 31,
+          "a_wins": 10,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.2581,
+          "bonett_price_ci95": [
+            0.0362,
+            0.4487
+          ],
+          "mcnemar_exact_p": 0.0385742,
+          "mcnemar_p_holm_fields": 0.308594,
+          "mcnemar_p_sidak_fields": 0.269995
+        },
+        "has_automatic_baseline": {
+          "n_paired": 31,
+          "a_wins": 7,
+          "b_wins": 4,
+          "diff_a_minus_b": 0.0968,
+          "bonett_price_ci95": [
+            -0.121,
+            0.3028
+          ],
+          "mcnemar_exact_p": 0.548828,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.96875
+        },
+        "rationale": {
+          "n_paired": 25,
+          "a_wins": 7,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.2,
+          "bonett_price_ci95": [
+            -0.0452,
+            0.4156
+          ],
+          "mcnemar_exact_p": 0.179687,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.695298
+        }
+      }
+    },
+    {
       "pair": "deepseek-v4.1-flash_16k vs regex",
       "family": "llm_vs_baseline",
       "paper_clustered": {
@@ -9066,12 +10466,12 @@
         ],
         "paired_t_p": 0.000480583,
         "sign_flip_perm_p": 0.000749963,
-        "paired_t_p_holm_all": 0.00480583,
-        "paired_t_p_sidak_all": 0.00479545,
-        "sign_flip_perm_p_holm_all": 0.00749963,
-        "paired_t_p_holm_family": 0.00192233,
-        "paired_t_p_sidak_family": 0.00192095,
-        "sign_flip_perm_p_holm_family": 0.00299985
+        "paired_t_p_holm_all": 0.00720874,
+        "paired_t_p_sidak_all": 0.00718454,
+        "sign_flip_perm_p_holm_all": 0.0112494,
+        "paired_t_p_holm_family": 0.00240291,
+        "paired_t_p_sidak_family": 0.00240061,
+        "sign_flip_perm_p_holm_family": 0.00374982
       },
       "pooled_core_naive_iid": {
         "n_paired_cells": 333,
@@ -9243,6 +10643,205 @@
       }
     },
     {
+      "pair": "glm-5.3-flash vs regex",
+      "family": "llm_vs_baseline",
+      "paper_clustered": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.1111,
+        "macro_paper_diff_a_minus_b": 0.1093,
+        "paper_wins": 18,
+        "paper_ties": 10,
+        "paper_losses": 4,
+        "cluster_se": 0.03054,
+        "t_stat": 3.5805,
+        "df": 31,
+        "cluster_t_ci95": [
+          0.0471,
+          0.1716
+        ],
+        "cluster_bootstrap_ci95": [
+          0.052,
+          0.1717
+        ],
+        "paired_t_p": 0.00115412,
+        "sign_flip_perm_p": 0.00129994,
+        "paired_t_p_holm_all": 0.0161577,
+        "paired_t_p_sidak_all": 0.016037,
+        "sign_flip_perm_p_holm_all": 0.0181992,
+        "paired_t_p_holm_family": 0.00461648,
+        "paired_t_p_sidak_family": 0.00460849,
+        "sign_flip_perm_p_holm_family": 0.00519976
+      },
+      "pooled_core_naive_iid": {
+        "n_paired_cells": 333,
+        "a_wins": 65,
+        "b_wins": 28,
+        "diff_a_minus_b": 0.1111,
+        "bonett_price_ci95": [
+          0.0547,
+          0.1662
+        ],
+        "mcnemar_exact_p": 0.000157571,
+        "warning": "Naive cell-level pooling ignores within-paper correlation; use paper_clustered for inference."
+      },
+      "per_field": {
+        "paper_type": {
+          "n_paired": 31,
+          "a_wins": 7,
+          "b_wins": 4,
+          "diff_a_minus_b": 0.0968,
+          "bonett_price_ci95": [
+            -0.121,
+            0.3028
+          ],
+          "mcnemar_exact_p": 0.548828,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.991566
+        },
+        "labeling_type": {
+          "n_paired": 32,
+          "a_wins": 7,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.1875,
+          "bonett_price_ci95": [
+            0.0041,
+            0.3488
+          ],
+          "mcnemar_exact_p": 0.0703125,
+          "mcnemar_p_holm_fields": 0.632813,
+          "mcnemar_p_sidak_fields": 0.481161
+        },
+        "is_jury_strict": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.072,
+            0.1327
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_broad": {
+          "n_paired": 31,
+          "a_wins": 6,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.1613,
+          "bonett_price_ci95": [
+            -0.019,
+            0.322
+          ],
+          "mcnemar_exact_p": 0.125
+        },
+        "uses_examples": {
+          "n_paired": 28,
+          "a_wins": 3,
+          "b_wins": 3,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1848,
+            0.1848
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_reference_answers": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 7,
+          "diff_a_minus_b": -0.0968,
+          "bonett_price_ci95": [
+            -0.3028,
+            0.121
+          ],
+          "mcnemar_exact_p": 0.548828,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.991566
+        },
+        "uses_rubric": {
+          "n_paired": 31,
+          "a_wins": 9,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.2903,
+          "bonett_price_ci95": [
+            0.0991,
+            0.4463
+          ],
+          "mcnemar_exact_p": 0.00390625,
+          "mcnemar_p_holm_fields": 0.0429688,
+          "mcnemar_p_sidak_fields": 0.0421393
+        },
+        "has_validation": {
+          "n_paired": 30,
+          "a_wins": 3,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0667,
+          "bonett_price_ci95": [
+            -0.086,
+            0.211
+          ],
+          "mcnemar_exact_p": 0.625,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.991566
+        },
+        "has_human_baseline": {
+          "n_paired": 31,
+          "a_wins": 7,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.1613,
+          "bonett_price_ci95": [
+            -0.0386,
+            0.3416
+          ],
+          "mcnemar_exact_p": 0.179687,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.794962
+        },
+        "has_automatic_baseline": {
+          "n_paired": 31,
+          "a_wins": 7,
+          "b_wins": 7,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.2376,
+            0.2376
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "rationale": {
+          "n_paired": 25,
+          "a_wins": 8,
+          "b_wins": 3,
+          "diff_a_minus_b": 0.2,
+          "bonett_price_ci95": [
+            -0.0671,
+            0.4374
+          ],
+          "mcnemar_exact_p": 0.226563,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.834432
+        },
+        "judge_models": {
+          "n_paired": 32,
+          "a_wins": 9,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.2812,
+          "bonett_price_ci95": [
+            0.0955,
+            0.4339
+          ],
+          "mcnemar_exact_p": 0.00390625,
+          "mcnemar_p_holm_fields": 0.0429688,
+          "mcnemar_p_sidak_fields": 0.0421393
+        }
+      }
+    },
+    {
       "pair": "gpt-oss-120b vs regex",
       "family": "llm_vs_baseline",
       "paper_clustered": {
@@ -9265,9 +10864,9 @@
         ],
         "paired_t_p": 0.00195323,
         "sign_flip_perm_p": 0.00189991,
-        "paired_t_p_holm_all": 0.0175791,
-        "paired_t_p_sidak_all": 0.0174424,
-        "sign_flip_perm_p_holm_all": 0.0170992,
+        "paired_t_p_holm_all": 0.025392,
+        "paired_t_p_sidak_all": 0.0250965,
+        "sign_flip_perm_p_holm_all": 0.0246988,
         "paired_t_p_holm_family": 0.00585969,
         "paired_t_p_sidak_family": 0.00584825,
         "sign_flip_perm_p_holm_family": 0.00569973
@@ -9464,9 +11063,9 @@
         ],
         "paired_t_p": 0.0470964,
         "sign_flip_perm_p": 0.0460977,
-        "paired_t_p_holm_all": 0.376771,
-        "paired_t_p_sidak_all": 0.320183,
-        "sign_flip_perm_p_holm_all": 0.368782,
+        "paired_t_p_holm_all": 0.565157,
+        "paired_t_p_sidak_all": 0.439485,
+        "sign_flip_perm_p_holm_all": 0.553172,
         "paired_t_p_holm_family": 0.0941928,
         "paired_t_p_sidak_family": 0.0919747,
         "sign_flip_perm_p_holm_family": 0.0921954
@@ -9663,9 +11262,9 @@
         ],
         "paired_t_p": 0.0602053,
         "sign_flip_perm_p": 0.059347,
-        "paired_t_p_holm_all": 0.421437,
-        "paired_t_p_sidak_all": 0.352513,
-        "sign_flip_perm_p_holm_all": 0.415429,
+        "paired_t_p_holm_all": 0.662258,
+        "paired_t_p_sidak_all": 0.494917,
+        "sign_flip_perm_p_holm_all": 0.652817,
         "paired_t_p_holm_family": 0.0941928,
         "paired_t_p_sidak_family": 0.0919747,
         "sign_flip_perm_p_holm_family": 0.0921954
@@ -9840,6 +11439,802 @@
       }
     },
     {
+      "pair": "glm-5.3-flash vs deepseek-v4.1-flash_16k",
+      "family": "llm_vs_llm",
+      "paper_clustered": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.0,
+        "macro_paper_diff_a_minus_b": 0.0003,
+        "paper_wins": 6,
+        "paper_ties": 17,
+        "paper_losses": 9,
+        "cluster_se": 0.01503,
+        "t_stat": 0.0231,
+        "df": 31,
+        "cluster_t_ci95": [
+          -0.0303,
+          0.031
+        ],
+        "cluster_bootstrap_ci95": [
+          -0.0276,
+          0.0327
+        ],
+        "paired_t_p": 0.98172,
+        "sign_flip_perm_p": 0.981301,
+        "paired_t_p_holm_all": 1.0,
+        "paired_t_p_sidak_all": 0.98172,
+        "sign_flip_perm_p_holm_all": 1.0,
+        "paired_t_p_holm_family": 1.0,
+        "paired_t_p_sidak_family": 0.98172,
+        "sign_flip_perm_p_holm_family": 1.0
+      },
+      "pooled_core_naive_iid": {
+        "n_paired_cells": 333,
+        "a_wins": 12,
+        "b_wins": 12,
+        "diff_a_minus_b": 0.0,
+        "bonett_price_ci95": [
+          -0.0298,
+          0.0298
+        ],
+        "mcnemar_exact_p": 1.0,
+        "warning": "Naive cell-level pooling ignores within-paper correlation; use paper_clustered for inference."
+      },
+      "per_field": {
+        "paper_type": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1021,
+            0.1627
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "labeling_type": {
+          "n_paired": 32,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0815,
+            0.0815
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_strict": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.072,
+            0.1327
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_broad": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 2,
+          "diff_a_minus_b": -0.0323,
+          "bonett_price_ci95": [
+            -0.1627,
+            0.1021
+          ],
+          "mcnemar_exact_p": 1.0
+        },
+        "uses_examples": {
+          "n_paired": 28,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0924,
+            0.0924
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_reference_answers": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 3,
+          "diff_a_minus_b": -0.0323,
+          "bonett_price_ci95": [
+            -0.1871,
+            0.1265
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_rubric": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1188,
+            0.1188
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_validation": {
+          "n_paired": 30,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0866,
+            0.0866
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_human_baseline": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1455,
+            0.1455
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_automatic_baseline": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 4,
+          "diff_a_minus_b": -0.0645,
+          "bonett_price_ci95": [
+            -0.2273,
+            0.1061
+          ],
+          "mcnemar_exact_p": 0.6875,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.999991
+        },
+        "rationale": {
+          "n_paired": 25,
+          "a_wins": 0,
+          "b_wins": 1,
+          "diff_a_minus_b": -0.04,
+          "bonett_price_ci95": [
+            -0.162,
+            0.0879
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "judge_models": {
+          "n_paired": 32,
+          "a_wins": 2,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0625,
+          "bonett_price_ci95": [
+            -0.0548,
+            0.1724
+          ],
+          "mcnemar_exact_p": 0.5,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.999512
+        }
+      }
+    },
+    {
+      "pair": "glm-5.3-flash vs gpt-oss-120b",
+      "family": "llm_vs_llm",
+      "paper_clustered": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.027,
+        "macro_paper_diff_a_minus_b": 0.0259,
+        "paper_wins": 10,
+        "paper_ties": 13,
+        "paper_losses": 9,
+        "cluster_se": 0.02446,
+        "t_stat": 1.0602,
+        "df": 31,
+        "cluster_t_ci95": [
+          -0.024,
+          0.0758
+        ],
+        "cluster_bootstrap_ci95": [
+          -0.0184,
+          0.0744
+        ],
+        "paired_t_p": 0.297264,
+        "sign_flip_perm_p": 0.298035,
+        "paired_t_p_holm_all": 1.0,
+        "paired_t_p_sidak_all": 0.82862,
+        "sign_flip_perm_p_holm_all": 1.0,
+        "paired_t_p_holm_family": 1.0,
+        "paired_t_p_sidak_family": 0.756124,
+        "sign_flip_perm_p_holm_family": 1.0
+      },
+      "pooled_core_naive_iid": {
+        "n_paired_cells": 333,
+        "a_wins": 34,
+        "b_wins": 25,
+        "diff_a_minus_b": 0.027,
+        "bonett_price_ci95": [
+          -0.0187,
+          0.0725
+        ],
+        "mcnemar_exact_p": 0.297595,
+        "warning": "Naive cell-level pooling ignores within-paper correlation; use paper_clustered for inference."
+      },
+      "per_field": {
+        "paper_type": {
+          "n_paired": 31,
+          "a_wins": 7,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.1613,
+          "bonett_price_ci95": [
+            -0.0386,
+            0.3416
+          ],
+          "mcnemar_exact_p": 0.179687,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.862027
+        },
+        "labeling_type": {
+          "n_paired": 32,
+          "a_wins": 4,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.0625,
+          "bonett_price_ci95": [
+            -0.103,
+            0.2207
+          ],
+          "mcnemar_exact_p": 0.6875,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.999909
+        },
+        "is_jury_strict": {
+          "n_paired": 31,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.084,
+            0.084
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_broad": {
+          "n_paired": 31,
+          "a_wins": 3,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1265,
+            0.1871
+          ],
+          "mcnemar_exact_p": 1.0
+        },
+        "uses_examples": {
+          "n_paired": 28,
+          "a_wins": 4,
+          "b_wins": 4,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.2066,
+            0.2066
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_reference_answers": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 6,
+          "diff_a_minus_b": -0.129,
+          "bonett_price_ci95": [
+            -0.3044,
+            0.062
+          ],
+          "mcnemar_exact_p": 0.289063,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.953604
+        },
+        "uses_rubric": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.0645,
+          "bonett_price_ci95": [
+            -0.1061,
+            0.2273
+          ],
+          "mcnemar_exact_p": 0.6875,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.999909
+        },
+        "has_validation": {
+          "n_paired": 30,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0866,
+            0.0866
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_human_baseline": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 2,
+          "diff_a_minus_b": -0.0323,
+          "bonett_price_ci95": [
+            -0.1627,
+            0.1021
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_automatic_baseline": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 5,
+          "diff_a_minus_b": -0.0323,
+          "bonett_price_ci95": [
+            -0.227,
+            0.1664
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "rationale": {
+          "n_paired": 25,
+          "a_wins": 4,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.08,
+          "bonett_price_ci95": [
+            -0.1293,
+            0.2775
+          ],
+          "mcnemar_exact_p": 0.6875,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.999909
+        },
+        "judge_models": {
+          "n_paired": 32,
+          "a_wins": 4,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.125,
+          "bonett_price_ci95": [
+            -0.0179,
+            0.2532
+          ],
+          "mcnemar_exact_p": 0.125,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.769809
+        }
+      }
+    },
+    {
+      "pair": "glm-5.3-flash vs qwen4_35b_verify",
+      "family": "llm_vs_llm",
+      "paper_clustered": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.033,
+        "macro_paper_diff_a_minus_b": 0.0332,
+        "paper_wins": 10,
+        "paper_ties": 17,
+        "paper_losses": 5,
+        "cluster_se": 0.02076,
+        "t_stat": 1.6008,
+        "df": 31,
+        "cluster_t_ci95": [
+          -0.0091,
+          0.0756
+        ],
+        "cluster_bootstrap_ci95": [
+          -0.003,
+          0.0795
+        ],
+        "paired_t_p": 0.119568,
+        "sign_flip_perm_p": 0.099945,
+        "paired_t_p_holm_all": 0.956544,
+        "paired_t_p_sidak_all": 0.638951,
+        "sign_flip_perm_p_holm_all": 0.899505,
+        "paired_t_p_holm_family": 0.836976,
+        "paired_t_p_sidak_family": 0.589918,
+        "sign_flip_perm_p_holm_family": 0.699615
+      },
+      "pooled_core_naive_iid": {
+        "n_paired_cells": 333,
+        "a_wins": 19,
+        "b_wins": 8,
+        "diff_a_minus_b": 0.033,
+        "bonett_price_ci95": [
+          0.0015,
+          0.0641
+        ],
+        "mcnemar_exact_p": 0.052239,
+        "warning": "Naive cell-level pooling ignores within-paper correlation; use paper_clustered for inference."
+      },
+      "per_field": {
+        "paper_type": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0968,
+          "bonett_price_ci95": [
+            -0.0631,
+            0.245
+          ],
+          "mcnemar_exact_p": 0.375,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.994316
+        },
+        "labeling_type": {
+          "n_paired": 32,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0815,
+            0.0815
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_strict": {
+          "n_paired": 31,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.084,
+            0.084
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_broad": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1188,
+            0.1188
+          ],
+          "mcnemar_exact_p": 1.0
+        },
+        "uses_examples": {
+          "n_paired": 28,
+          "a_wins": 1,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1307,
+            0.1307
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_reference_answers": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1021,
+            0.1627
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_rubric": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0968,
+          "bonett_price_ci95": [
+            -0.0631,
+            0.245
+          ],
+          "mcnemar_exact_p": 0.375,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.994316
+        },
+        "has_validation": {
+          "n_paired": 30,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0866,
+            0.0866
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_human_baseline": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1021,
+            0.1627
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_automatic_baseline": {
+          "n_paired": 31,
+          "a_wins": 3,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1265,
+            0.1871
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "rationale": {
+          "n_paired": 25,
+          "a_wins": 1,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1452,
+            0.1452
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "judge_models": {
+          "n_paired": 32,
+          "a_wins": 2,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0625,
+          "bonett_price_ci95": [
+            -0.0548,
+            0.1724
+          ],
+          "mcnemar_exact_p": 0.5,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.998047
+        }
+      }
+    },
+    {
+      "pair": "glm-5.3-flash vs qwen4_35b",
+      "family": "llm_vs_llm",
+      "paper_clustered": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.036,
+        "macro_paper_diff_a_minus_b": 0.0364,
+        "paper_wins": 11,
+        "paper_ties": 16,
+        "paper_losses": 5,
+        "cluster_se": 0.02083,
+        "t_stat": 1.7451,
+        "df": 31,
+        "cluster_t_ci95": [
+          -0.0061,
+          0.0788
+        ],
+        "cluster_bootstrap_ci95": [
+          0.0,
+          0.0824
+        ],
+        "paired_t_p": 0.0908703,
+        "sign_flip_perm_p": 0.0683466,
+        "paired_t_p_holm_all": 0.884654,
+        "paired_t_p_sidak_all": 0.603967,
+        "sign_flip_perm_p_holm_all": 0.683466,
+        "paired_t_p_holm_family": 0.726962,
+        "paired_t_p_sidak_family": 0.533333,
+        "sign_flip_perm_p_holm_family": 0.546773
+      },
+      "pooled_core_naive_iid": {
+        "n_paired_cells": 333,
+        "a_wins": 20,
+        "b_wins": 8,
+        "diff_a_minus_b": 0.036,
+        "bonett_price_ci95": [
+          0.004,
+          0.0676
+        ],
+        "mcnemar_exact_p": 0.0356981,
+        "warning": "Naive cell-level pooling ignores within-paper correlation; use paper_clustered for inference."
+      },
+      "per_field": {
+        "paper_type": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0968,
+          "bonett_price_ci95": [
+            -0.0631,
+            0.245
+          ],
+          "mcnemar_exact_p": 0.375,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.994316
+        },
+        "labeling_type": {
+          "n_paired": 32,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0815,
+            0.0815
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_strict": {
+          "n_paired": 31,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.084,
+            0.084
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "is_jury_broad": {
+          "n_paired": 31,
+          "a_wins": 1,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1188,
+            0.1188
+          ],
+          "mcnemar_exact_p": 1.0
+        },
+        "uses_examples": {
+          "n_paired": 28,
+          "a_wins": 2,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0357,
+          "bonett_price_ci95": [
+            -0.1123,
+            0.1789
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_reference_answers": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1021,
+            0.1627
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "uses_rubric": {
+          "n_paired": 31,
+          "a_wins": 4,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0968,
+          "bonett_price_ci95": [
+            -0.0631,
+            0.245
+          ],
+          "mcnemar_exact_p": 0.375,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.994316
+        },
+        "has_validation": {
+          "n_paired": 30,
+          "a_wins": 0,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.0866,
+            0.0866
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_human_baseline": {
+          "n_paired": 31,
+          "a_wins": 2,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1021,
+            0.1627
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "has_automatic_baseline": {
+          "n_paired": 31,
+          "a_wins": 3,
+          "b_wins": 2,
+          "diff_a_minus_b": 0.0323,
+          "bonett_price_ci95": [
+            -0.1265,
+            0.1871
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "rationale": {
+          "n_paired": 25,
+          "a_wins": 1,
+          "b_wins": 1,
+          "diff_a_minus_b": 0.0,
+          "bonett_price_ci95": [
+            -0.1452,
+            0.1452
+          ],
+          "mcnemar_exact_p": 1.0,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 1.0
+        },
+        "judge_models": {
+          "n_paired": 32,
+          "a_wins": 2,
+          "b_wins": 0,
+          "diff_a_minus_b": 0.0625,
+          "bonett_price_ci95": [
+            -0.0548,
+            0.1724
+          ],
+          "mcnemar_exact_p": 0.5,
+          "mcnemar_p_holm_fields": 1.0,
+          "mcnemar_p_sidak_fields": 0.998047
+        }
+      }
+    },
+    {
       "pair": "deepseek-v4.1-flash_16k vs qwen4_35b",
       "family": "llm_vs_llm",
       "paper_clustered": {
@@ -9862,12 +12257,12 @@
         ],
         "paired_t_p": 0.119604,
         "sign_flip_perm_p": 0.117794,
-        "paired_t_p_holm_all": 0.59802,
-        "paired_t_p_sidak_all": 0.47108,
-        "sign_flip_perm_p_holm_all": 0.706764,
-        "paired_t_p_holm_family": 0.478416,
-        "paired_t_p_sidak_family": 0.399224,
-        "sign_flip_perm_p_holm_family": 0.471176
+        "paired_t_p_holm_all": 0.956544,
+        "paired_t_p_sidak_all": 0.638951,
+        "sign_flip_perm_p_holm_all": 0.942352,
+        "paired_t_p_holm_family": 0.836976,
+        "paired_t_p_sidak_family": 0.589918,
+        "sign_flip_perm_p_holm_family": 0.706764
       },
       "pooled_core_naive_iid": {
         "n_paired_cells": 333,
@@ -10061,12 +12456,12 @@
         ],
         "paired_t_p": 0.152649,
         "sign_flip_perm_p": 0.155192,
-        "paired_t_p_holm_all": 0.610596,
-        "paired_t_p_sidak_all": 0.484471,
-        "sign_flip_perm_p_holm_all": 0.77596,
-        "paired_t_p_holm_family": 0.478416,
-        "paired_t_p_sidak_family": 0.399224,
-        "sign_flip_perm_p_holm_family": 0.471176
+        "paired_t_p_holm_all": 0.956544,
+        "paired_t_p_sidak_all": 0.638951,
+        "sign_flip_perm_p_holm_all": 1.0,
+        "paired_t_p_holm_family": 0.836976,
+        "paired_t_p_sidak_family": 0.589918,
+        "sign_flip_perm_p_holm_family": 0.77596
       },
       "pooled_core_naive_iid": {
         "n_paired_cells": 333,
@@ -10260,12 +12655,12 @@
         ],
         "paired_t_p": 0.33572,
         "sign_flip_perm_p": 0.325434,
-        "paired_t_p_holm_all": 0.975159,
-        "paired_t_p_sidak_all": 0.692526,
+        "paired_t_p_holm_all": 1.0,
+        "paired_t_p_sidak_all": 0.82862,
         "sign_flip_perm_p_holm_all": 1.0,
-        "paired_t_p_holm_family": 0.67144,
-        "paired_t_p_sidak_family": 0.558732,
-        "sign_flip_perm_p_holm_family": 0.650868
+        "paired_t_p_holm_family": 1.0,
+        "paired_t_p_sidak_family": 0.756124,
+        "sign_flip_perm_p_holm_family": 1.0
       },
       "pooled_core_naive_iid": {
         "n_paired_cells": 333,
@@ -10459,12 +12854,12 @@
         ],
         "paired_t_p": 0.803885,
         "sign_flip_perm_p": 0.80261,
-        "paired_t_p_holm_all": 0.975159,
-        "paired_t_p_sidak_all": 0.803885,
+        "paired_t_p_holm_all": 1.0,
+        "paired_t_p_sidak_all": 0.961539,
         "sign_flip_perm_p_holm_all": 1.0,
-        "paired_t_p_holm_family": 0.803885,
-        "paired_t_p_sidak_family": 0.803885,
-        "sign_flip_perm_p_holm_family": 0.80261
+        "paired_t_p_holm_family": 1.0,
+        "paired_t_p_sidak_family": 0.961539,
+        "sign_flip_perm_p_holm_family": 1.0
       },
       "pooled_core_naive_iid": {
         "n_paired_cells": 333,
@@ -10658,8 +13053,8 @@
         ],
         "paired_t_p": 0.325053,
         "sign_flip_perm_p": 1.0,
-        "paired_t_p_holm_all": 0.975159,
-        "paired_t_p_sidak_all": 0.692526,
+        "paired_t_p_holm_all": 1.0,
+        "paired_t_p_sidak_all": 0.82862,
         "sign_flip_perm_p_holm_all": 1.0,
         "paired_t_p_holm_family": 0.325053,
         "paired_t_p_sidak_family": 0.325053,
@@ -10857,8 +13252,8 @@
         ],
         "paired_t_p": 0.0884654,
         "sign_flip_perm_p": 0.250087,
-        "paired_t_p_holm_all": 0.530792,
-        "paired_t_p_sidak_all": 0.426361,
+        "paired_t_p_holm_all": 0.884654,
+        "paired_t_p_sidak_all": 0.603967,
         "sign_flip_perm_p_holm_all": 1.0,
         "paired_t_p_holm_family": 0.176931,
         "paired_t_p_sidak_family": 0.169105,
@@ -11057,8 +13452,8 @@
         ],
         "paired_t_p": 0.00280715,
         "sign_flip_perm_p": 0.000249988,
-        "paired_t_p_holm": 0.00280715,
-        "sign_flip_perm_p_holm": 0.000499976
+        "paired_t_p_holm": 0.0112286,
+        "sign_flip_perm_p_holm": 0.00124994
       }
     },
     {
@@ -11083,8 +13478,34 @@
         ],
         "paired_t_p": 0.00137295,
         "sign_flip_perm_p": 0.000899955,
-        "paired_t_p_holm": 0.0027459,
-        "sign_flip_perm_p_holm": 0.000899955
+        "paired_t_p_holm": 0.00686475,
+        "sign_flip_perm_p_holm": 0.00359982
+      }
+    },
+    {
+      "pair": "qwen4_35b_verify vs glm-5.3-flash",
+      "paper_clustered_cited_page_quotes": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.0648,
+        "macro_paper_diff_a_minus_b": 0.062,
+        "paper_wins": 11,
+        "paper_ties": 19,
+        "paper_losses": 2,
+        "cluster_se": 0.02294,
+        "t_stat": 2.7013,
+        "df": 31,
+        "cluster_t_ci95": [
+          0.0152,
+          0.1088
+        ],
+        "cluster_bootstrap_ci95": [
+          0.0243,
+          0.1118
+        ],
+        "paired_t_p": 0.0110947,
+        "sign_flip_perm_p": 0.00769962,
+        "paired_t_p_holm": 0.0332841,
+        "sign_flip_perm_p_holm": 0.0230989
       }
     },
     {
@@ -11109,8 +13530,86 @@
         ],
         "paired_t_p": 3.4359e-12,
         "sign_flip_perm_p": 4.99975e-05,
-        "paired_t_p_holm": 1.71795e-11,
-        "sign_flip_perm_p_holm": 0.000249987
+        "paired_t_p_holm": 3.09231e-11,
+        "sign_flip_perm_p_holm": 0.000449977
+      }
+    },
+    {
+      "pair": "glm-5.3-flash vs deepseek-v4.1-flash_16k",
+      "paper_clustered_cited_page_quotes": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.0229,
+        "macro_paper_diff_a_minus_b": 0.0232,
+        "paper_wins": 9,
+        "paper_ties": 17,
+        "paper_losses": 6,
+        "cluster_se": 0.03003,
+        "t_stat": 0.7718,
+        "df": 31,
+        "cluster_t_ci95": [
+          -0.0381,
+          0.0844
+        ],
+        "cluster_bootstrap_ci95": [
+          -0.0339,
+          0.0782
+        ],
+        "paired_t_p": 0.446103,
+        "sign_flip_perm_p": 0.476776,
+        "paired_t_p_holm": 0.446103,
+        "sign_flip_perm_p_holm": 0.476776
+      }
+    },
+    {
+      "pair": "glm-5.3-flash vs gpt-oss-120b",
+      "paper_clustered_cited_page_quotes": {
+        "n_papers": 31,
+        "ratio_diff_a_minus_b": 0.5572,
+        "macro_paper_diff_a_minus_b": 0.5344,
+        "paper_wins": 28,
+        "paper_ties": 1,
+        "paper_losses": 2,
+        "cluster_se": 0.05587,
+        "t_stat": 9.5653,
+        "df": 30,
+        "cluster_t_ci95": [
+          0.4203,
+          0.6485
+        ],
+        "cluster_bootstrap_ci95": [
+          0.4468,
+          0.6591
+        ],
+        "paired_t_p": 1.27467e-10,
+        "sign_flip_perm_p": 4.99975e-05,
+        "paired_t_p_holm": 1.01974e-09,
+        "sign_flip_perm_p_holm": 0.000449977
+      }
+    },
+    {
+      "pair": "glm-5.3-flash vs qwen4_35b",
+      "paper_clustered_cited_page_quotes": {
+        "n_papers": 32,
+        "ratio_diff_a_minus_b": 0.092,
+        "macro_paper_diff_a_minus_b": 0.0885,
+        "paper_wins": 12,
+        "paper_ties": 15,
+        "paper_losses": 5,
+        "cluster_se": 0.04588,
+        "t_stat": 1.9297,
+        "df": 31,
+        "cluster_t_ci95": [
+          -0.005,
+          0.1821
+        ],
+        "cluster_bootstrap_ci95": [
+          0.0113,
+          0.1895
+        ],
+        "paired_t_p": 0.0628377,
+        "sign_flip_perm_p": 0.0508475,
+        "paired_t_p_holm": 0.125675,
+        "sign_flip_perm_p_holm": 0.101695
       }
     },
     {
@@ -11135,8 +13634,8 @@
         ],
         "paired_t_p": 7.02011e-09,
         "sign_flip_perm_p": 4.99975e-05,
-        "paired_t_p_holm": 2.80804e-08,
-        "sign_flip_perm_p_holm": 0.000249987
+        "paired_t_p_holm": 4.91408e-08,
+        "sign_flip_perm_p_holm": 0.000449977
       }
     },
     {
@@ -11161,8 +13660,8 @@
         ],
         "paired_t_p": 5.54919e-07,
         "sign_flip_perm_p": 4.99975e-05,
-        "paired_t_p_holm": 1.66476e-06,
-        "sign_flip_perm_p_holm": 0.000249987
+        "paired_t_p_holm": 3.32951e-06,
+        "sign_flip_perm_p_holm": 0.000449977
       }
     }
   ],
@@ -11182,6 +13681,14 @@
       "rationale_all_gold": 0.75,
       "judge_models_pdf_only_f1": 0.8933,
       "judge_models_all_gold_f1": 0.8725
+    },
+    "glm-5.3-flash": {
+      "pdf_only_ratio_acc": 0.8468,
+      "all_gold_incl_code_ratio_acc": 0.8393,
+      "rationale_pdf_only": 0.76,
+      "rationale_all_gold": 0.6786,
+      "judge_models_pdf_only_f1": 0.9505,
+      "judge_models_all_gold_f1": 0.9297
     },
     "gpt-oss-120b": {
       "pdf_only_ratio_acc": 0.8198,

@@ -56,7 +56,7 @@ MODEL_CONFIGS: dict[str, dict[str, Any]] = {
     },
     "glm-5.3-flash": {
         "max_chars": 200_000,
-        "max_tokens": 8192,
+        "max_tokens": 16384,
         "extra_kwargs": {"reasoning_effort": "low"},
     },
 }
@@ -362,8 +362,12 @@ def main() -> None:
 
     schema_str = json.dumps(EveryJuryEverPaperRecord.model_json_schema())
 
-    base_url = os.environ.get("OPENAI_BASE_URL") or os.environ.get("SOCLAAS_BASE_URL", "")
-    api_key = os.environ.get("OPENAI_API_KEY") or os.environ.get("SOCLAAS_API_KEY", "")
+    if os.environ.get("OPENAI_BASE_URL"):
+        base_url = os.environ["OPENAI_BASE_URL"]
+        api_key = os.environ.get("OPENAI_API_KEY", "")
+    else:
+        base_url = os.environ.get("SOCLAAS_BASE_URL", "")
+        api_key = os.environ.get("SOCLAAS_API_KEY", "")
     if any(m != "regex" for m in args.models):
         if not base_url or not api_key:
             raise SystemExit("OPENAI_BASE_URL / OPENAI_API_KEY (or SOCLAAS_BASE_URL / SOCLAAS_API_KEY) must be set for LLM runs.")

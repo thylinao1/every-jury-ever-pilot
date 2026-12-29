@@ -52,5 +52,5 @@ In `evaleval/proceedings-to-paper` (`docs/architecture.md`), numeric benchmark e
 ---
 
 ## 3. Open-Weight Compute Scaling Path (Zero API Cost)
-- Our pilot demonstrates that open-weight models (`qwen4:35b`, `deepseek-v4.1-flash`, `gpt-oss-120b`) served via standard OpenAI-compatible vLLM / SoCLaaS endpoints handle full non-bibliography papers (up to 200k chars / ~50k tokens) with near-100% strict Pydantic v2 JSON validity and zero per-token API fees.
+- Our pilot demonstrates that open-weight models (`glm-5.3-flash`, `deepseek-v4.1-flash`, `qwen4:35b`, `gpt-oss-120b`) served via standard OpenAI-compatible vLLM / SoCLaaS endpoints handle full non-bibliography papers (up to 200k chars / ~50k tokens) with near-100% strict Pydantic v2 JSON validity and zero per-token API fees.
 - Adding a thin `providers/openai_compat.py` client alongside `providers/openrouter.py` lets EvalEval run 500–3,000+ proceedings papers (ACL Anthology, NeurIPS, ICML, ICLR) on university GPU clusters (e.g. NUS SoC A100/H100/H200 via vLLM or SoCLaaS) while preserving identical checkpoint contracts, quote verification, and `RUN-SEAL.json` provenance guarantees.

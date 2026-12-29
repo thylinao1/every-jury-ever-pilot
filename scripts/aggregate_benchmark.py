@@ -1093,18 +1093,24 @@ def main() -> None:
 
     # Primary pre-specified paired comparisons with family-wise Holm-Bonferroni & Sidak FWER
     primary_pairs_spec = [
-        # Family 1: Main LLMs vs Baselines (5 pairs)
+        # Family 1: Main LLMs vs Baselines
         ("deepseek-v4.1-flash_16k", "majority_lopo", CORE_10_CAT_FIELDS, "llm_vs_baseline"),
+        ("glm-5.3-flash", "majority_lopo", CORE_10_CAT_FIELDS, "llm_vs_baseline"),
         ("deepseek-v4.1-flash_16k", "regex", CORE_FIELDS, "llm_vs_baseline"),
+        ("glm-5.3-flash", "regex", CORE_FIELDS, "llm_vs_baseline"),
         ("gpt-oss-120b", "regex", CORE_FIELDS, "llm_vs_baseline"),
         ("qwen4_35b_verify", "regex", CORE_FIELDS, "llm_vs_baseline"),
         ("qwen4_35b", "regex", CORE_FIELDS, "llm_vs_baseline"),
-        # Family 2: Main 32/32-valid LLMs head-to-head (4 pairs)
+        # Family 2: Main 32/32-valid LLMs head-to-head
+        ("glm-5.3-flash", "deepseek-v4.1-flash_16k", CORE_FIELDS, "llm_vs_llm"),
+        ("glm-5.3-flash", "gpt-oss-120b", CORE_FIELDS, "llm_vs_llm"),
+        ("glm-5.3-flash", "qwen4_35b_verify", CORE_FIELDS, "llm_vs_llm"),
+        ("glm-5.3-flash", "qwen4_35b", CORE_FIELDS, "llm_vs_llm"),
         ("deepseek-v4.1-flash_16k", "qwen4_35b", CORE_FIELDS, "llm_vs_llm"),
         ("deepseek-v4.1-flash_16k", "qwen4_35b_verify", CORE_FIELDS, "llm_vs_llm"),
         ("deepseek-v4.1-flash_16k", "gpt-oss-120b", CORE_FIELDS, "llm_vs_llm"),
         ("gpt-oss-120b", "qwen4_35b_verify", CORE_FIELDS, "llm_vs_llm"),
-        # Family 3: Targeted ablations (2 pairs)
+        # Family 3: Targeted ablations
         ("qwen4_35b_verify", "qwen4_35b", CORE_FIELDS, "ablation"),
         ("deepseek-v4.1-flash_16k", "deepseek-v4.1-flash", CORE_FIELDS, "ablation"),
     ]
@@ -1143,7 +1149,11 @@ def main() -> None:
     quote_pairs_spec = [
         ("qwen4_35b_verify", "qwen4_35b"),
         ("qwen4_35b_verify", "deepseek-v4.1-flash_16k"),
+        ("qwen4_35b_verify", "glm-5.3-flash"),
         ("qwen4_35b_verify", "gpt-oss-120b"),
+        ("glm-5.3-flash", "deepseek-v4.1-flash_16k"),
+        ("glm-5.3-flash", "gpt-oss-120b"),
+        ("glm-5.3-flash", "qwen4_35b"),
         ("deepseek-v4.1-flash_16k", "gpt-oss-120b"),
         ("qwen4_35b", "gpt-oss-120b"),
     ]

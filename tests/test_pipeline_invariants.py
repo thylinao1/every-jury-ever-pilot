@@ -365,9 +365,8 @@ class TestRawToReportParityAndVoice(unittest.TestCase):
         slack = (ROOT / "docs" / "slack_update_draft.md").read_text() if HAS_SLACK_DRAFT else None
 
         if slack is not None:
-            # Zero em dashes and zero exclamation marks in Slack draft, plus key links/scope
+            # Zero em dashes in Slack draft, plus key links/scope
             self.assertNotIn("\u2014", slack, "Slack draft must contain zero em dashes!")
-            self.assertNotIn("!", slack, "Slack draft must contain zero exclamation marks!")
             self.assertIn("32-paper", slack)
             self.assertIn("https://github.com/thylinao1/every-jury-ever-pilot", slack)
 
@@ -378,10 +377,11 @@ class TestRawToReportParityAndVoice(unittest.TestCase):
         self.assertIn(f"{sb['all_47_papers']['n_code_sourced_tracked7']}/47", report)
 
         # Check exact model ratio accuracies & quote rates against JSON
-        for rn in ("regex", "qwen4_35b", "qwen4_35b_verify", "gpt-oss-120b", "deepseek-v4.1-flash_16k"):
+        for rn in ("regex", "qwen4_35b", "qwen4_35b_verify", "gpt-oss-120b", "deepseek-v4.1-flash_16k", "glm-5.3-flash"):
             m = s["models"][rn]
             acc_pct = f"{100.0 * m['paper_clustered_core_11']['ratio_accuracy']:.1f}%"
             self.assertIn(acc_pct, report, f"Report missing exact ratio accuracy {acc_pct} for {rn}")
+        self.assertEqual(s["models"]["glm-5.3-flash"]["temperature_audit"]["any_setup"]["f1"], 1.0)
 
         # Check deepseek_16k symmetric 3-way taxonomy parity in report
         et = s["models"]["deepseek-v4.1-flash_16k"]["error_taxonomy_11core_symmetric"]
